@@ -1,0 +1,14 @@
+# Training and part 2 (Python 3.10). trl must be exactly this version: video_grpo.py overrides its internals.
+torch==2.8.0
+torchvision==0.23.0
+transformers==4.57.1
+trl==0.26.2
+peft==0.21.3
+vllm==0.11.0
+accelerate==1.15.0
+datasets==4.8.5
+safetensors==0.8.0
+numpy==2.2.6
+opencv-python-headless==5.0.0.93
+pillow==12.3.0
+pyyaml==6.0.3

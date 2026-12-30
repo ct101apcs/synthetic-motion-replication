@@ -1,0 +1,9 @@
+# Evaluation with vLLM (Python 3.10). For the tables and figures alone, numpy and matplotlib are enough.
+torch==2.8.0
+torchvision==0.23.0
+transformers==4.57.1
+vllm==0.11.0
+numpy==2.2.6
+opencv-python-headless==5.0.0.93
+pillow==12.3.0
+matplotlib==3.10.9
